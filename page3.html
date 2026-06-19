@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>多元的我 - 生活碎片</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #fff9f3;
+            color: #5c4b42;
+            line-height: 1.8;
+            animation: pageFade 0.8s ease;
+        }
+        @keyframes pageFade {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        nav {
+            background-color: #f8cbae;
+            box-shadow: 0 2px 12px #f3e0d0;
+            padding: 16px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        nav a {
+            color: #6b4f3f;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffffff;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .section {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 32px;
+            margin-bottom: 28px;
+            box-shadow: 0 4px 14px #f3e6da;
+            transition: 0.3s;
+        }
+        .section:hover {
+            transform: translateY(-4px);
+        }
+        .section h2 {
+            color: #d4966e;
+            border-left: 6px solid #f8cbae;
+            padding-left: 12px;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+        .block-card {
+            background:#fef0e6;
+            border-radius:14px;
+            padding:18px;
+            margin-bottom:16px;
+        }
+        .block-card h4 {
+            color:#b07c58;
+            margin-bottom:8px;
+            font-size:16px;
+        }
+        .item {
+            padding: 12px 0;
+            font-size: 15px;
+        }
+        .pic-single {
+            width: 100%;
+            max-width: 420px;
+            border-radius: 14px;
+            overflow: hidden;
+            margin: 18px auto;
+            box-shadow: 0 3px 10px #e8d9cc;
+        }
+        .pic-single img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+        .pic-row {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 18px 0;
+        }
+        .pic-row .pic-single {
+            width: 45%;
+            margin: 0;
+        }
+        .jump-btn {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .jump-btn a {
+            display: inline-block;
+            background-color: #f8cbae;
+            color: #fff;
+            text-decoration: none;
+            padding: 11px 26px;
+            border-radius: 30px;
+            font-size: 15px;
+            transition: 0.3s;
+            margin: 0 8px;
+        }
+        .jump-btn a:hover {
+            background-color: #e8b090;
+        }
+        footer {
+            background: #fff;
+            border-radius: 20px;
+            padding: 32px;
+            max-width: 900px;
+            margin: 0 auto 40px;
+            box-shadow: 0 4px 14px #f3e6da;
+        }
+        footer h3 {
+            color: #d4966e;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        @media (max-width: 550px) {
+            nav a {
+                font-size: 12px;
+                margin: 0 5px;
+            }
+            .pic-row {
+                flex-direction: column;
+                align-items: center;
+            }
+            .pic-row .pic-single {
+                width: 85%;
+            }
+        }
+    </style>
+</head>
+<body>
+<!-- 全局统一导航 -->
+<nav>
+    <a href="index.html">首页封面</a>
+    <a href="index.html#about">关于我</a>
+    <a href="page2.html">个人成绩</a>
+    <a href="page3.html">多元生活</a>
+    <a href="#contact">联系我</a>
+</nav>
+<div class="container">
+    <!-- 生活总述 -->
+    <div class="section" id="life">
+        <h2>🌷 生活碎片 · 多元的我</h2>
+        <div class="block-card">
+            <p class="item">课余时光兼顾绘画、阅读、摄影，喜欢捕捉校园与路边温柔风景、小动物，在日常里收集治愈自己的美好瞬间。</p>
+        </div>
+    </div>
+
+    <!-- 绘画板块：风景临摹、动物插画 -->
+    <div class="section">
+        <h2>🎨 手绘作品</h2>
+        <div class="block-card">
+            <h4>灯塔风景临摹</h4>
+            <p class="item">闲暇临摹海边灯塔风景，用素描线条表现明暗层次，安静画画是解压的最好方式。</p>
+            <div class="pic-single">
+                <img src="draw_lighthouse.jpg" alt="灯塔素描临摹">
+            </div>
+        </div>
+        <div class="block-card">
+            <h4>小狗静物插画</h4>
+            <p class="item">喜欢温顺小动物，手绘小狗素描，柔和线条表现毛茸茸的毛发质感。</p>
+            <div class="pic-single">
+                <img src="draw_dog.jpg" alt="小狗素描插画">
+            </div>
+        </div>
+    </div>
+
+    <!-- 在看的书籍 -->
+    <div class="section">
+        <h2>📖 日常阅读</h2>
+        <div class="block-card">
+            <h4>摄影学习书籍实拍</h4>
+            <p class="item">课余自学摄影构图知识，学习不同拍摄角度、光影搭配，提升记录风景的拍摄审美。</p>
+            <div class="pic-single">
+                <img src="book_photo.jpg" alt="摄影书籍实拍">
+            </div>
+        </div>
+    </div>
+
+    <!-- 喜欢的小动物 -->
+    <div class="section">
+        <h2>🐱 偶遇小动物</h2>
+        <div class="block-card">
+            <h4>路边偶遇流浪小猫</h4>
+            <p class="item">夜晚路边偶遇的小白猫，温顺胆小，随手拍下治愈瞬间，格外喜欢柔软可爱的小动物。</p>
+            <div class="pic-single">
+                <img src="cat_street.jpg" alt="路边小猫实拍">
+            </div>
+        </div>
+    </div>
+
+    <!-- 校园美景 -->
+    <div class="section">
+        <h2>🌸 校园风光记录</h2>
+        <div class="block-card">
+            <h4>春日蔷薇花墙</h4>
+            <p class="item">校园春日盛放的粉白蔷薇，路过随手记录满墙繁花，是校园春天标志性风景。</p>
+            <div class="pic-single">
+                <img src="campus_rose.jpg" alt="校园蔷薇花景">
+            </div>
+        </div>
+        <div class="block-card">
+            <h4>傍晚粉调晚霞</h4>
+            <p class="item">傍晚时分粉橙色晚霞铺满天空，云朵层次分明，温柔暮色治愈一整天疲惫。</p>
+            <div class="pic-single">
+                <img src="sunset_sky.jpg" alt="傍晚晚霞实拍">
+            </div>
+        </div>
+    </div>
+
+    <!-- 页面跳转 -->
+    <div class="jump-btn">
+        <a href="index.html">返回首页</a>
+        <a href="page2.html">返回个人成绩</a>
+    </div>
+</div>
+
+<!-- 底部统一联系我 -->
+<footer id="contact">
+    <h3>📩 联系我</h3>
+    <div class="item">院校：华北水利水电大学 · 慧泉书院</div>
+    <div class="item">专业：软件工程（大二）</div>
+    <div class="item">电子邮箱：398430512@qq.com</div>
+    <div class="item">寄语：欢迎老师、同学交流学习心得、生活趣事，我会及时回复！</div>
+</footer>
+</body>
+</html>

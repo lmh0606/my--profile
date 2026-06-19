@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人综合展示主页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #fff9f3;
+            color: #5c4b42;
+            line-height: 1.8;
+            animation: pageFade 0.8s ease;
+        }
+        @keyframes pageFade {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* 全局导航 */
+        nav {
+            background-color: #f8cbae;
+            box-shadow: 0 2px 12px #f3e0d0;
+            padding: 16px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        nav a {
+            color: #6b4f3f;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffffff;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .home-card {
+            background: #fff;
+            border-radius: 22px;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 6px 18px #f0e2d5;
+            margin-bottom: 35px;
+        }
+        .avatar {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid #f8cbae;
+            margin: 0 auto 16px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+        .avatar:hover {
+            transform: scale(1.06);
+        }
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .home-name {
+            font-size: 30px;
+            color: #4e3c31;
+            font-weight: 600;
+        }
+        .home-info {
+            color: #947c6b;
+            margin: 10px 0;
+            font-size: 16px;
+        }
+        .motto {
+            display: inline-block;
+            background: #fef0e6;
+            padding: 8px 20px;
+            border-radius: 30px;
+            margin-top: 12px;
+            color: #b07c58;
+            font-size: 15px;
+        }
+        .section {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 32px;
+            margin-bottom: 28px;
+            box-shadow: 0 4px 14px #f3e6da;
+            transition: 0.3s;
+        }
+        .section:hover {
+            transform: translateY(-4px);
+        }
+        .section h2 {
+            color: #d4966e;
+            border-left: 6px solid #f8cbae;
+            padding-left: 12px;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+        .jump-btn {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .jump-btn a {
+            display: inline-block;
+            background-color: #f8cbae;
+            color: #fff;
+            text-decoration: none;
+            padding: 11px 26px;
+            border-radius: 30px;
+            font-size: 15px;
+            transition: 0.3s;
+            margin: 0 8px;
+        }
+        .jump-btn a:hover {
+            background-color: #e8b090;
+        }
+        footer {
+            background: #fff;
+            border-radius: 20px;
+            padding: 32px;
+            max-width: 900px;
+            margin: 0 auto 40px;
+            box-shadow: 0 4px 14px #f3e6da;
+        }
+        footer h3 {
+            color: #d4966e;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        .item {
+            padding: 12px 0;
+            font-size: 15px;
+        }
+        @media (max-width: 550px) {
+            nav a {
+                font-size: 12px;
+                margin: 0 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+<!-- 全局统一导航 -->
+<nav>
+    <a href="index.html">首页封面</a>
+    <a href="index.html#about">关于我</a>
+    <a href="page2.html">个人成绩</a>
+    <a href="page3.html">多元生活</a>
+    <a href="#contact">联系我</a>
+</nav>
+<div class="container">
+    <!-- 首页封面（头像绑定avatar.jpg） -->
+    <div class="home-card" id="home">
+        <div class="avatar">
+            <img src="avatar.jpg" alt="个人卡通头像">
+        </div>
+        <div class="home-name">李镁涵</div>
+        <div class="home-info">华北水利水电大学 · 慧泉书院 | 软件工程 大二</div>
+        <div class="motto">保持热爱，稳步前行✨</div>
+    </div>
+    <!-- 全方位自我介绍 分块卡片布局 -->
+    <div class="section" id="about">
+        <h2>🙋 全方位自我介绍</h2>
+        <div style="display: grid; gap: 16px; margin-top:20px;">
+            <!-- 基础背景模块 -->
+            <div style="background:#fef0e6; border-radius:14px; padding:18px;">
+                <h4 style="color:#b07c58; margin-bottom:8px; font-size:16px;">📚 基础背景</h4>
+                <p style="font-size:15px; line-height:1.7;">目前就读于华北水利水电大学慧泉书院软件工程专业大二，性格温和细心，待人真诚，拥有极强集体责任感，擅长协调同学、处理班级日常事务。</p>
+            </div>
+            <!-- 校内任职模块 -->
+            <div style="background:#fef0e6; border-radius:14px; padding:18px;">
+                <h4 style="color:#b07c58; margin-bottom:8px; font-size:16px;">🤝 校内任职</h4>
+                <p style="font-size:15px; line-height:1.7;">现任班级纪律委员、新生朋辈辅导员、学院党政办公室学生助理，长期参与学生服务工作，锻炼沟通、统筹、文字撰写能力。</p>
+            </div>
+            <!-- 学习特质模块 -->
+            <div style="background:#fef0e6; border-radius:14px; padding:18px;">
+                <h4 style="color:#b07c58; margin-bottom:8px; font-size:16px;">💻 学习特质</h4>
+                <p style="font-size:15px; line-height:1.7;">自律性强，擅长规划学习时间，对待编程课程踏实钻研，专业排名靠前，主动参与学科竞赛提升实操能力。</p>
+            </div>
+            <!-- 兴趣爱好模块 -->
+            <div style="background:#fef0e6; border-radius:14px; padding:18px;">
+                <h4 style="color:#b07c58; margin-bottom:8px; font-size:16px;">✨ 兴趣爱好</h4>
+                <p style="font-size:15px; line-height:1.7;">长跑（校运会女子1500米季军）、文学阅读、轻音乐、记录校园生活，运动让我保持韧性，文字与风景治愈日常压力。</p>
+            </div>
+            <!-- 个人理念模块 -->
+            <div style="background:#fef0e6; border-radius:14px; padding:18px;">
+                <h4 style="color:#b07c58; margin-bottom:8px; font-size:16px;">🌱 个人理念</h4>
+                <p style="font-size:15px; line-height:1.7;">脚踏实地积累学业与实践经验，兼顾学业成长与生活热爱，愿意持续学习、不断完善自身综合能力。</p>
+            </div>
+        </div>
+    </div>
+    <!-- 页面跳转按钮 -->
+    <div class="jump-btn">
+        <a href="page2.html">前往个人成绩</a>
+        <a href="page3.html">前往多元生活</a>
+    </div>
+</div>
+<!-- 每页底部统一：联系我 -->
+<footer id="contact">
+    <h3>📩 联系我</h3>
+    <div class="item">院校：华北水利水电大学 · 慧泉书院</div>
+    <div class="item">专业：软件工程（大二）</div>
+    <div class="item">电子邮箱：398430512@qq.com</div>
+    <div class="item">寄语：欢迎老师、同学交流学习心得、生活趣事，我会及时回复！</div>
+</footer>
+</body>
+</html>

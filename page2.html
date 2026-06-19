@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人成绩</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            background-color: #fff9f3;
+            color: #5c4b42;
+            line-height: 1.8;
+            animation: pageFade 0.8s ease;
+        }
+        @keyframes pageFade {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        nav {
+            background-color: #f8cbae;
+            box-shadow: 0 2px 12px #f3e0d0;
+            padding: 16px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        nav a {
+            color: #6b4f3f;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            color: #ffffff;
+        }
+        /* 本页子标签锚点导航 */
+        .sub-nav {
+            max-width: 900px;
+            margin: 20px auto 0;
+            text-align: center;
+            padding: 12px;
+        }
+        .sub-nav a {
+            display: inline-block;
+            margin: 0 8px;
+            padding: 6px 14px;
+            background: #fef0e6;
+            border-radius: 20px;
+            color: #b07c58;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+        .sub-nav a:hover {
+            background: #f8cbae;
+            color: #fff;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .section {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 32px;
+            margin-bottom: 28px;
+            box-shadow: 0 4px 14px #f3e6da;
+            transition: 0.3s;
+        }
+        .section:hover {
+            transform: translateY(-4px);
+        }
+        .section h2 {
+            color: #d4966e;
+            border-left: 6px solid #f8cbae;
+            padding-left: 12px;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+        .item {
+            padding: 12px 0;
+            font-size: 15px;
+        }
+        .pic-single {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 14px;
+            overflow: hidden;
+            margin: 18px auto;
+            box-shadow: 0 3px 10px #e8d9cc;
+        }
+        .pic-single img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+        .pic-row {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 18px 0;
+        }
+        .pic-row .pic-single {
+            width: 45%;
+            margin: 0;
+        }
+        .tag {
+            display: inline-block;
+            background: #fef0e6;
+            color: #b07c58;
+            padding: 7px 14px;
+            border-radius: 25px;
+            margin: 6px 4px;
+            transition: 0.25s;
+        }
+        .tag:hover {
+            transform: translateY(-3px);
+        }
+        .jump-btn {
+            text-align: center;
+            margin: 40px 0;
+        }
+        .jump-btn a {
+            display: inline-block;
+            background-color: #f8cbae;
+            color: #fff;
+            text-decoration: none;
+            padding: 11px 26px;
+            border-radius: 30px;
+            font-size: 15px;
+            transition: 0.3s;
+            margin: 0 8px;
+        }
+        .jump-btn a:hover {
+            background-color: #e8b090;
+        }
+        footer {
+            background: #fff;
+            border-radius: 20px;
+            padding: 32px;
+            max-width: 900px;
+            margin: 0 auto 40px;
+            box-shadow: 0 4px 14px #f3e6da;
+        }
+        footer h3 {
+            color: #d4966e;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        .block-card {
+            background:#fef0e6;
+            border-radius:14px;
+            padding:18px;
+            margin-bottom:16px;
+        }
+        .block-card h4 {
+            color:#b07c58;
+            margin-bottom:8px;
+            font-size:16px;
+        }
+        @media (max-width: 550px) {
+            nav a {
+                font-size: 12px;
+                margin: 0 5px;
+            }
+            .sub-nav a {
+                margin: 4px;
+                font-size: 12px;
+            }
+            .pic-row {
+                flex-direction: column;
+                align-items: center;
+            }
+            .pic-row .pic-single {
+                width: 85%;
+            }
+        }
+    </style>
+</head>
+<body>
+<!-- 全局导航 -->
+<nav>
+    <a href="index.html">首页封面</a>
+    <a href="index.html#about">关于我</a>
+    <a href="page2.html">个人成绩</a>
+    <a href="page3.html">多元生活</a>
+    <a href="#contact">联系我</a>
+</nav>
+<!-- 本页子标签锚点导航 -->
+<div class="sub-nav">
+    <a href="#study">学业成长</a>
+    <a href="#honor">荣誉履历</a>
+    <a href="#practice">实践经历</a>
+    <a href="#skill">技能清单</a>
+    <a href="#works">作品展厅</a>
+    <a href="#diary">学习随笔</a>
+</div>
+<div class="container">
+    <!-- 学业成长 -->
+    <div class="section" id="study">
+        <h2>📖 学业成长</h2>
+        <div class="block-card">
+            <h4>📚 日常学习笔记</h4>
+            <p class="item">课上同步记录知识点，课后整理习题、代码思路、数据库与编程错题，形成完整复习笔记，夯实专业基础。</p>
+            <div class="pic-single">
+                <img src="study_notes.jpg" alt="课堂与课后学习笔记">
+            </div>
+        </div>
+        <div class="block-card">
+            <h4>📖 专业学习规划</h4>
+            <p class="item">1. 专业方向：主修软件工程，系统学习程序设计、数据结构、数据库原理、Web开发等计算机核心课程。</p>
+            <p class="item">2. 学习状态：课堂专注投入，主动课后拓展编程实操，自主学习能力突出，坚持定期复盘知识点。</p>
+            <p class="item">3. 学习成果：专业排名靠前，理论基础扎实，多次完成课程综合设计，具备基础项目开发能力。</p>
+            <p class="item">4. 发展规划：现阶段夯实代码基础、备战蓝桥杯等学科竞赛，长期目标是深耕Web前后端开发方向。</p>
+        </div>
+    </div>
+    <!-- 荣誉履历（放置全部证书图片） -->
+    <div class="section" id="honor">
+        <h2>🏆 荣誉履历</h2>
+        <div class="block-card">
+            <h4>📜 全部荣誉证书展示</h4>
+            <p class="item">包含国家励志奖学金、三好学生、优秀团员、优良学风标兵、蓝桥杯省三等奖、英语四级合格六项证书。</p>
+            <div class="pic-single">
+                <img src="cert_all.jpg" alt="各类荣誉获奖证书合集">
+            </div>
+        </div>
+        <div class="block-card">
+            <h4>🏅 奖项文字总结</h4>
+            <p class="item">1. 综合评优：获评校级三好学生，荣获2024-2025学年国家励志奖学金。</p>
+            <p class="item">2. 学科竞赛：第十七届蓝桥杯程序设计大赛 C/C++ 河南赛区三等奖。</p>
+            <p class="item">3. 思想与学风：年度优秀团员、优良学风标兵，顺利通过入党积极分子培训考核。</p>
+            <p class="item">4. 语言能力：大学英语四级考试合格，具备基础英文文档阅读能力。</p>
+            <p class="item">5. 志愿服务：多次参与校园迎新、公益宣讲、文明校园等志愿活动。</p>
+        </div>
+    </div>
+    <!-- 实践经历 -->
+    <div class="section" id="practice">
+        <h2>🛠 实践经历</h2>
+        <div class="block-card">
+            <h4>🤝 校内学生工作</h4>
+            <p class="item">1. 党政办公室助理：协助整理归档文件、接待师生、撰写基础通知文案，熟悉行政办公流程。</p>
+            <p class="item">2. 班级纪律委员：维护班级课堂秩序，统计考勤，协调班委组织学风建设主题活动。</p>
+            <p class="item">3. 新生朋辈辅导员：对接大一新生，解答选课、学习、生活相关疑问，分享专业学习经验。</p>
+            <p class="item">4. 校园活动：参与校运动会、团日活动、学科分享会等活动的组织与后勤工作。</p>
+        </div>
+        <div class="block-card">
+            <h4>🔌 硬件课程项目</h4>
+            <p class="item">数字电路课程实训作品：心形点阵LED灯光电路板，掌握基础单片机、电路焊接与硬件逻辑控制。</p>
+            <div class="pic-single">
+                <img src="circuit_project.jpg" alt="心形LED硬件课程项目">
+            </div>
+        </div>
+    </div>
+    <!-- 技能清单 -->
+    <div class="section" id="skill">
+        <h2>💡 技能清单</h2>
+        <div class="block-card">
+            <h4>📋 综合能力分类</h4>
+            <p class="item"><strong>专业技术：</strong>Java基础、HTML/CSS网页开发、JSP、MySQL数据库、AI辅助代码生成</p>
+            <p class="item"><strong>办公能力：</strong>Word/Excel/PPT全套办公软件，文档排版、数据统计、文案撰写</p>
+            <p class="item"><strong>综合软技能：</strong>活动统筹、团队协作、公众沟通、文字编辑、时间规划</p>
+            <p class="item"><strong>特长爱好：</strong>长跑赛事、文字创作、摄影记录校园风景</p>
+            <div style="margin-top:15px;">
+                <span class="tag">Java编程</span>
+                <span class="tag">Web前端</span>
+                <span class="tag">数据库</span>
+                <span class="tag">Office办公</span>
+                <span class="tag">文案撰写</span>
+                <span class="tag">统筹组织</span>
+                <span class="tag">数字电路</span>
+                <span class="tag">长跑运动</span>
+            </div>
+        </div>
+    </div>
+    <!-- 作品展厅（网页设计+课程项目） -->
+    <div class="section" id="works">
+        <h2>🎞 作品展厅</h2>
+        <div class="block-card">
+            <h4>🌐 个人展示网站（本项目）</h4>
+            <p class="item">独立设计开发三页面JSP个人介绍网站，适配Tomcat部署，实现页面互通跳转、锚点导航、响应式布局。</p>
+            <div class="pic-single">
+                <img src="web_page1.jpg" alt="个人网站首页设计截图">
+            </div>
+        </div>
+        <div class="block-card">
+            <h4>📂 其他课程作品</h4>
+            <p class="item">1. 课程作业：各类算法实验报告、数据库课程设计、HTML静态页面作业。</p>
+            <p class="item">2. 文字作品：活动策划稿、班级工作总结、学习心得、活动宣传文案。</p>
+            <p class="item">3. 小组项目：软件工程小组课题，负责页面搭建与文档整理工作。</p>
+        </div>
+    </div>
+    <!-- 学习随笔 -->
+    <div class="section" id="diary">
+        <h2>📝 学习随笔</h2>
+        <div class="block-card">
+            <h4>📓 成长感悟</h4>
+            <p class="item">1. 成长感悟：大学是沉淀自我的阶段，短期刷题、长期坚持才能真正吃透编程知识。</p>
+            <p class="item">2. 编程心得：代码学习没有捷径，多敲、多调试、多看别人的开源案例，循序渐进提升逻辑思维。</p>
+            <p class="item">3. 平衡感悟：学生工作会占用时间，但合理规划可以同时锻炼综合能力，和学习相辅相成。</p>
+            <p class="item">4. 未来期许：保持踏实耐心，持续打磨技术，同时保留生活里的热爱，做全面发展的学生。</p>
+        </div>
+    </div>
+    <!-- 页面跳转 -->
+    <div class="jump-btn">
+        <a href="index.html">返回首页</a>
+        <a href="page3.html">前往多元生活</a>
+    </div>
+</div>
+<!-- 底部统一联系我 -->
+<footer id="contact">
+    <h3>📩 联系我</h3>
+    <div class="item">院校：华北水利水电大学 · 慧泉书院</div>
+    <div class="item">专业：软件工程（大二）</div>
+    <div class="item">电子邮箱：398430512@qq.com</div>
+    <div class="item">寄语：欢迎老师、同学交流学习心得、生活趣事，我会及时回复！</div>
+</footer>
+</body>
+</html>
